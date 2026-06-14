@@ -11,3 +11,4 @@ vless://c89f8024-48a5-473d-9a71-df0a76568b27@snapp.ir:2083?encryption=none&secur
 trojan://humanity@216.24.57.1:443?security=tls&sni=www.calmloud.com&insecure=0&allowInsecure=0&ech=54.mk%2Budp%3A%2F%2F8.8.8.8&type=ws&path=%2Fassignment#telegram%20%40mtmvpn
 trojan://humanity@185.208.79.149:443?security=tls&sni=www.creationlong.org&insecure=0&allowInsecure=0&type=ws&host=www.creationlong.org&path=%2Fassignment#%40internet_azad_2026%20%3A%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D9%85%D8%A7
 trojan://d02e3bb7e6b3333e818d36866d40de6e@43.198.203.3:29642?security=tls&sni=www.nintendogames.net&insecure=1&allowInsecure=1&type=tcp&headerType=none#telegram%20%40mtmvpn
+vless://ad356e93-cc14-417d-9f4e-32376d03f5b7@ip.feywebsite.ir:2096?encryption=none&security=tls&sni=07e357aa7e747ca4.hOzHeEn.Ir&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=greattehran.hozheen.ir&path=%2Fws%3Fed#%F0%9F%A6%89%40FreeConfigForYou
